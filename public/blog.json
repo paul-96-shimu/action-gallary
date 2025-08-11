@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "title": "Vintage Camera",
+        "description": "A classic Fujifilm X-series camera in excellent condition.",
+        "currentBidPrice": 2850,
+        "timeLeft": "3h 10m",
+        "bidsCount": 17,
+        "image": "https://i.ibb.co/VY38k21L/some-image.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Electric Guitar",
+        "description": "Beautiful blue electric guitar with custom tone knobs and chrome hardware.",
+        "currentBidPrice": 1200,
+        "timeLeft": "5h 30m",
+        "bidsCount": 24,
+        "image": "https://i.ibb.co/BH6f7FnJ/some-image.jpg"
+    },
+    {
+        "id": 3,
+        "title": "Antique Wooden Chair",
+        "description": "A finely crafted vintage chair with rustic finish and carved details.",
+        "currentBidPrice": 430,
+        "timeLeft": "2d 5h",
+        "bidsCount": 12,
+        "image": "https://i.ibb.co/mWYtjWF/your-image.jpg"
+    },
+    {
+        "id": 4,
+        "title": "Poetry Bestseller",
+        "description": "Milk and Honey by Rupi Kaur, in excellent condition, a collector's favorite.",
+        "currentBidPrice": 75,
+        "timeLeft": "8h 45m",
+        "bidsCount": 9,
+        "image": "https://i.ibb.co/fYYGqtC2/your-image.jpg"
+    },
+    {
+        "id": 5,
+        "title": "Floral Still Life Painting",
+        "description": "A masterfully detailed floral oil painting inspired by Dutch Baroque art.",
+        "currentBidPrice": 2900,
+        "timeLeft": "3d 1h",
+        "bidsCount": 19,
+        "image": "https://i.ibb.co/hFjhJMsj/your-image.jpg"
+    },
+    {
+        "id": 6,
+        "title": "Modern Art Sculpture",
+        "description": "An abstract metal sculpture with sleek, modern lines.",
+        "currentBidPrice": 1800,
+        "timeLeft": "1d 10h",
+        "bidsCount": 15,
+        "image": "https://i.ibb.co/XfwWkCHz/your-image.jpg"
+    },
+    {
+        "id": 7,
+        "title": "Developer Laptop",
+        "description": "MacBook Pro with dual-screen setup, perfect for coding and productivity.",
+        "currentBidPrice": 1850,
+        "timeLeft": "6h 20m",
+        "bidsCount": 31,
+        "image": "https://i.ibb.co/tMTVmF5K/developer-laptop.jpg"
+    }
+]
